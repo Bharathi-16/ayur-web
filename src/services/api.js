@@ -1,4 +1,4 @@
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://ayur-backend-4.onrender.com'|| 'http://localhost:8080';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://ayur-backend-production.up.railway.app' || 'http://localhost:8080';
 
 export const api = {
   async getStatus() {
